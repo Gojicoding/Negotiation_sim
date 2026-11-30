@@ -2,21 +2,162 @@
 <head>
 </head>
 <body>
-<div id='deskcontain'>
-<img src='DealDeskin.png' id='deskin'>
-<img src='https://i.pinimg.com/474x/9f/13/67/9f13679d700caea9f094fff293063a59.jpg' id='LabelOwner'>
-<
-</div>
+<header class='stats-bar'>
+<table id='stats_holder'><td id='Lev'>Leverage:</td><td id='Freedom'>CFree:<td id='Royalty'>Rylty:</td><td id='Cash'>Cash:</td></table>
+</header>
 <div>
-</div> 
+
+	<img src='https://i.pinimg.com/474x/9f/13/67/9f13679d700caea9f094fff293063a59.jpg' id='LabelOwner'>
+	
+	<img src='DealDeskin2.png' id='deskin'>
+	
+</div>
+
+<div class=Dialogue-bar>
+</div>
+   <div id='dual-contain'>
+	<div class=choice-bar> 
+
+	
+		<button class='Choice'></button> 
+		<button class='Choice'></button> 
+		<button class='Choice'></button>	
+
+	</div> 
+
+    	<senderButt id='send'>
+      		<p>Send</p>
+    	</senderButt> 
+  </div>
+
 <style>
-#deskcontain{
- size:300px
+
+
+	body > div{
+	display: flex; flex-direction: column; align-items: center; justify-content: center;
+	}
+
+
+
+.choice-bar {
+      display: flex;
+      flex-direction:row;
+      flex:1;
+      gap:10px;
+
+      /*height:100%;
+	justify-content: space-around;
+      background:purple;
+      padding: 10px;
+      border-bottom: 2px solid #333;
+	
+      font-size: 14px;
+      font-weight: bold;*/
+    }
+
+
+.Choice{
+flex: 1; /* Each of the 3 buttons takes an equal 1/3 share of .choice-bar */
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 12px;
+
 }
+
+
+#dual-contain{
+
+ display: flex;
+      align-items:stretch;
+	flex-direction:row;
+      gap:10px;
+      background:purple;
+      padding: 10px;
+      border-bottom: 2px solid #333;
+	height:60%;
+      font-size: 14px;
+      font-weight: bold;
+
+}
+
+
+
+.Dialogue-bar {
+display:flex;
+justify-content:center;
+align-content:center;
+margin:0 auto;
+background:white;
+padding:10px;
+height:70px; 
+font-size:14px;
+font-weight:bold;
+width:60%;
+bottom:15%;
+
+}
+.stats-bar {
+  display: flex;
+      align-items:flex-start;
+      background:purple;
+      padding: 10px;
+      border-bottom: 2px solid #333;
+	height:40px;
+      font-size: 14px;
+      font-weight: bold;
+}
+
+
+body{
+background-color:black;
+}
+#deskin{
+  height:264.6px; //756x36 keep everything pixelated at the same size and ratio. So make them on the same sprite //sheet.
+  width:5.6px;
+
+image-rendering:pixelated;
+}
+
+
+
   #LabelOwner{
-    size:20px;
+    height:204px;
+    width:143.48px;
   }
+
+
+
+
+
+#labelInt{
+
+height:300px;
+width:300px;
+position:absolute;
+left:32%;
+bottom:20%;
+} 
+
+
+#send{
+	display:flex;
+	justify-content:center;
+	justify-content:center;
+ 	margin-left: auto;
+	width:20%;
+	background-color:grey;
+	cursor:pointer;
+
+}
+
+
+#Leverage{
+background-color:black;
+}
+
 </style> 
-<script>
+<script src='Base.js' type='module'>
 </script> 
 </body>
